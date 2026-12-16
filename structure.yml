@@ -4,7 +4,7 @@
   color: "#419bfa"
   autoExpand: false
   
-- displayName: Mobile
+- displayName: Enterprise OS
   description: Documentation on iOS and Android devices.
   displayIcon: https://cdn.realsgii2.dev/wise-software-docs-static/wiseMobile.png
   color: "#6048da"
