@@ -2,7 +2,7 @@
 
 The Accounting Dashboard gives you an at-a-glance view of payables and other accounting information. Use the tabs across the top to move between the dashboard and the Accounting work areas. This is separate from the Activities Dashboard, which focuses on daily work such as service stops, work orders, reminders, and tasks.
 
-> **Screenshot placeholder:** Insert a readable, full-window screenshot from the updated UI with the Accounting **Dashboard** tab selected. Show the top KPI cards (**Total Payables**, **Overdue**, **DPO**, **Current Ratio**, and **Cash Coverage**) and the dashboard panels (**Aging Analysis**, **Liabilities**, **Undeposited Funds**, **Balance Sheet**, and **Top Vendors**). Current Ratio and Cash Coverage should not show a **Days** suffix. If the panels do not all fit in one view, add a second screenshot after scrolling. Use sanitized data or mask vendor names and financial figures before publishing.
+> **Screenshot placeholder — dashboard overview:** Place a current, readable screenshot of the Accounting **Dashboard** tab here. Include the Accounting tabs, KPI cards, and dashboard panels. Use the updated UI: Current Ratio and Cash Coverage must not show a **Days** suffix. Use sanitized data or mask vendor names and financial figures.
 
 ## Navigate Accounting
 
@@ -17,7 +17,7 @@ The tabs across the top of the screen open these areas:
 | **Ledgers** | Open ledger information. See [Ledgers](10-ledgers.md). |
 | **Pay Invoices** | Open the vendor invoice payment workflow. See [Pay Invoices](14-pay-invoices.md). |
 | **Reconcile** | Open account reconciliation. See [Reconcile](16-reconcile.md). |
-| **Banking** | Open banking features. |
+| **Banking** | Open banking features. This tab appears only when Banking is enabled for the organization. |
 
 ## Summary cards
 
@@ -29,6 +29,8 @@ The cards summarize the vendor invoices and account balances loaded for the dash
 - **Current Ratio** — current assets divided by current liabilities. The displayed target is **greater than 1.5**. The card is red below 1.0, orange from 1.0 to below 1.5, and green at 1.5 or higher.
 - **Cash Coverage** — cash-account balances compared with total payables, displayed as a percentage. At 100%, cash equals total payables; below 100%, the card shows the percentage shortfall. The card is red below 50%, orange from 50% to below 100%, and green at 100% or higher.
 
+> **Screenshot placeholder — KPI cards:** Place a close, readable screenshot of the five cards here. Ensure the Current Ratio and Cash Coverage cards show no **Days** suffix; mask all financial figures.
+
 **Cash Coverage note:** The dashboard calculation compares cash with payables, but the card's tooltip describes coverage of interest payments. Until those are reconciled, interpret the card according to the calculation described above.
 
 ## Dashboard panels
@@ -39,6 +41,8 @@ The cards summarize the vendor invoices and account balances loaded for the dash
 - **Balance Sheet** shows total Assets, Liabilities, and Equity, along with the D/E Ratio and whether Assets balance with Liabilities plus Equity.
 - **Top Vendors** ranks up to ten vendors by the amount currently owed on their invoices. It may show no chart when there is no vendor data to plot.
 
+> **Screenshot placeholder — dashboard panels:** Place a screenshot of the Aging Analysis, Liabilities, Undeposited Funds, Balance Sheet, and Top Vendors panels here. If they do not fit in one view, use sequential screenshots and mask financial figures and vendor names.
+
 The dashboard can extend below the visible area. Use the vertical scrollbar to view any panels farther down the page.
 
 ## Related accounting topics
@@ -48,6 +52,5 @@ The dashboard can extend below the visible area. Use the vertical scrollbar to v
 - [Checks](06-checks.md)
 - [Sales Tax](08-sales-tax.md)
 - [Ledgers](10-ledgers.md)
-- [Card History](12-card-history.md)
 - [Pay Invoices](14-pay-invoices.md)
 - [Reconcile](16-reconcile.md)
