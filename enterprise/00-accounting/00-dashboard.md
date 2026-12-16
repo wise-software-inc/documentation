@@ -12,12 +12,12 @@ The tabs across the top of the screen open these areas:
 |---|---|
 | **Dashboard** | View the accounting summary and dashboard panels described below. |
 | **Invoices** | Open vendor invoices. See [Invoices](02-invoices.md). |
-| **Account Register** | Review activity for a cash account. |
+| **Account Register** | Review activity for a cash account. See [Account Register](04-account-register.md). |
 | **Sales Tax** | Open sales tax information. See [Sales Tax](08-sales-tax.md). |
 | **Ledgers** | Open ledger information. See [Ledgers](10-ledgers.md). |
-| **Pay Invoices** | Open the vendor invoice payment workflow. See [Pay Invoices](14-pay-invoices.md). |
+| **Pay Invoices** | Open the vendor invoice payment workflow. See [Pay Invoices](11-pay-invoices.md). |
 | **Reconcile** | Open account reconciliation. See [Reconcile](16-reconcile.md). |
-| **Banking** | Open banking features. This tab appears only when Banking is enabled for the organization. |
+| **Banking** | Open banking features. This tab appears only when Banking is enabled for the organization. See [Banking](17-banking.md). |
 
 ## Summary cards
 
@@ -45,12 +45,12 @@ The cards summarize the vendor invoices and account balances loaded for the dash
 
 The dashboard can extend below the visible area. Use the vertical scrollbar to view any panels farther down the page.
 
-## Related accounting topics
+## Guides for other Accounting tabs
 
 - [Invoices](02-invoices.md)
-- [Deposits](04-deposits.md)
-- [Checks](06-checks.md)
+- [Account Register](04-account-register.md)
 - [Sales Tax](08-sales-tax.md)
 - [Ledgers](10-ledgers.md)
-- [Pay Invoices](14-pay-invoices.md)
+- [Pay Invoices](11-pay-invoices.md)
 - [Reconcile](16-reconcile.md)
+- [Banking](17-banking.md)
