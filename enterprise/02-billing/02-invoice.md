@@ -100,6 +100,8 @@ You can manually type a line description with or without a price or item number 
 
 Once an item is on the invoice you can edit the quantity of the line if multiple of the same item are to be charged. The inventory site the item was sold from defaults based on the local settings but can be updated in the Site column. The description can be edited as needed. The taxability and price of the line will default based on the inventory entry, if needed, use the pulldown to change it.
 
+When departments are available for the selected store, use the **Dept.** column to assign a department to each invoice line. Different lines can be assigned to different departments. The department is saved with the line. To manage departments and store availability, see [Departments](https://docs.wisesoftwareinc.com/enterprise/company/departments); to review department sales, see [Department Sales Summary](https://docs.wisesoftwareinc.com/enterprise/reports#department-sales-summary).
+
 
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_11.5de24b45.png)
