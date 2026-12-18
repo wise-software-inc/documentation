@@ -36,20 +36,28 @@ The cards summarize the vendor invoices and account balances loaded for the dash
 ## Dashboard panels
 
 - **Aging Analysis** groups vendor-invoice balances by due date: current/not past due, **1–30 Days**, **31–60 Days**, **61–90 Days**, and **90+ Days** past due.
-- **Liabilities** breaks down positive balances across Accounts Payable, Credit Cards, Loans, Payroll, Sales Tax, and Other liabilities. Categories without a positive balance are not shown.
-- **Undeposited Funds** shows an amount and count. The panel notes that depositing these funds improves cash position.
-- **Balance Sheet** shows total Assets, Liabilities, and Equity, along with the D/E Ratio and whether Assets balance with Liabilities plus Equity.
-- **Top Vendors** ranks up to ten vendors by the amount currently owed on their invoices. It may show no chart when there is no vendor data to plot.
 
 ![Aging Analysis panel grouping vendor invoice balances by overdue period](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_Aging.png)
 
+- **Liabilities** breaks down positive balances across Accounts Payable, Credit Cards, Loans, Payroll, Sales Tax, and Other liabilities. Categories without a positive balance are not shown.
+
+
 ![Liabilities panel showing balances by liability category](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_Liabilites.png)
+
+
+- **Undeposited Funds** shows an amount and count. The panel notes that depositing these funds improves cash position.
 
 ![Undeposited Funds panel showing an amount and count](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_Undeposited.png)
 
+- **Balance Sheet** shows total Assets, Liabilities, and Equity, along with the D/E Ratio and whether Assets balance with Liabilities plus Equity.
+
 ![Balance Sheet panel showing assets, liabilities, equity, and debt-to-equity ratio](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_BalanceSheet.png)
 
+
+- **Top Vendors** ranks up to ten vendors by the amount currently owed on their invoices. It may show no chart when there is no vendor data to plot.
+
 ![Top Vendors panel ranking vendors by outstanding invoice balances](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_TopVendors.png)
+
 
 The dashboard can extend below the visible area. Use the vertical scrollbar to view any panels farther down the page.
 
