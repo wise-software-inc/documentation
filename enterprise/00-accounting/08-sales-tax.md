@@ -1,28 +1,29 @@
 # Sales Tax
 
-Use the **Sales Tax** tab in Payables to review unpaid tax amounts by tax authority and record a payment. Starting a payment requires **Write Accounting** permission.
+Use the **Sales Tax** tab in Payables to review recorded sales-tax payments and start a new payment. Viewing the history does not require the payment form. Creating a payment requires **Write Accounting** permission.
 
-> **Screenshot placeholder — Sales Tax tab:** Place a readable screenshot of the Sales Tax tab here. Show the **Tax Details** form and **Sales Tax History** grid. Mask tax authority names, check numbers, dates, and financial amounts.
+![Sales Tax History grid listing payment dates, tax authorities, cash accounts, and amounts](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_SalesTax.png)
 
-## Start a sales tax payment
+## Review payment history
 
-1. Select **Add** in the Payables quick actions. The payment form is enabled and unpaid tax amounts load for the selected End Date.
-2. Review **Start Date**, which defaults to today and is used as the payment date.
-3. Review **End Date**, which defaults to the last day of the current month. Changing End Date reloads the unpaid tax items for that date.
-4. Choose a **Cash Account**. The first available cash account is selected by default.
-5. Review the rows in **Sales Tax History**. Each row represents a tax authority and shows its **Check Number**, **Amount Owed**, and **Amount** to pay. The Amount initially matches Amount Owed.
-6. If paying a different amount, edit the row's **Amount**. The **Amount** field in Tax Details is read-only and shows the sum of the row amounts.
+The **Sales Tax History** grid lists recorded payments, newest first. Each row shows the **Transaction Date**, **Paid To**, **Cash Account**, and total **Amount**. Select a row to open **Sales Tax Payment Details**, which shows the transaction date, cash account, total paid, and amounts paid to each tax authority.
 
-> **Screenshot placeholder — payment entry:** Place a screenshot after Add has loaded the unpaid tax items. Show Start Date, End Date, Cash Account, the editable Amount column, and the total Amount field. Mask all sensitive data.
+![Sales Tax Payment Details showing the transaction date, cash account, total paid, and amounts paid to each tax authority](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_SalesTax_Paid.png)
 
-## Process the payment
+## Pay sales tax
 
-When the total Amount is greater than zero, select **Process** in the Payables quick actions. The workflow creates check entries for the listed tax authorities using the entered amounts and records the sales tax payment history. After processing, the entry form is cleared.
+1. Select **Add** in the Payables quick actions to open **Pay Sales Tax**. The transaction date defaults to today, **Unpaid Through** defaults to the last day of the current month, and the first available cash account is selected.
+2. Choose the **Cash Account** to use for payment. Change **Unpaid Through** if needed; the list of unpaid tax amounts reloads for that date.
+3. Review each tax authority's **Check Number** and **Amount Owed**. Enter a check number and the **Payment Amount** for every authority you are paying. Payment Amount initially matches Amount Owed; you can edit it for a partial payment or leave an authority unpaid by setting its payment amount to zero.
+4. Optionally enter a **Reference**. Check **Total Payment** to confirm the sum of the payment amounts.
+5. Select **Pay Sales Tax**. The button is available when the transaction date, unpaid-through date, and cash account are set, the total payment is greater than zero, and each payment amount above zero has a check number.
 
-The form also displays a **Print Checks** option, selected by default. In the current implementation, this setting does not control the check entries created by Process. Confirm your organization's check-printing procedure with an accounting administrator.
+Processing creates a separate check for each tax authority with a positive payment amount, using the check number entered for that row. The payment is also added to Sales Tax History with the combined total. After successful processing, the payment window closes and the history list refreshes.
 
-## If the form or tax items are unavailable
+![Pay Sales Tax form showing payment dates, cash account, reference, total payment, and tax-authority payment amounts](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_SalesTax_Payment.png)
 
-- If **Add** does not enable the form, ask an administrator to verify that you have **Write Accounting** permission.
-- If no unpaid tax items appear, check the selected End Date and contact an accounting administrator if you expected amounts to be due.
-- If the Process action does not complete, verify that the total Amount is greater than zero and that a Cash Account is selected.
+## Troubleshooting
+
+- **Add does not open the payment form:** Verify that you have **Write Accounting** permission.
+- **No unpaid tax amounts appear:** Check the **Unpaid Through** date. Contact an accounting administrator if you expected tax to be due.
+- **Pay Sales Tax is unavailable:** Confirm a cash account and both dates are set, at least one payment amount is greater than zero, and every positive payment amount has a check number.

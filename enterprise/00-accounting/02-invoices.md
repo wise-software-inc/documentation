@@ -2,7 +2,7 @@
 
 The **Invoices** tab shows the Vendor Invoice History grid. Use it to review vendor invoice details and amounts due. Select an invoice row to open that invoice in a separate window.
 
-> **Screenshot placeholder — Vendor Invoice History:** Place a readable screenshot of the Invoices tab here. Show the grid headers and the Due total in the footer. Mask vendor names, invoice numbers, references, dates, and financial amounts.
+![Vendor Invoice History grid listing invoice numbers, references, vendors, dates, payments, statuses, and amounts due](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Vendor_Invoices.png)
 
 ## Review the invoice list
 
@@ -23,7 +23,7 @@ The grid displays these read-only columns:
 
 Select an invoice row to open its details in a separate **Vendor Invoice** window. The window title includes the invoice number.
 
-> **Screenshot placeholder — Vendor Invoice window:** Place a screenshot of the window opened from an invoice row here. Show where the invoice number appears in the title and mask all vendor and financial information.
+![Vendor Invoice window showing the details of a selected invoice](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Vendor_Invoice.png)
 
 ## Delete an invoice
 
