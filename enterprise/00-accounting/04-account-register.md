@@ -2,7 +2,7 @@
 
 Use the **Account Register** tab in Payables to review activity for a cash account. The register grid is read-only; selecting supported transaction rows opens their details.
 
-![](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Account_Regsiter.png)
+![Account Register showing cash-account activity, date filters, transaction types, debits, credits, and balances](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Account_Regsiter.png)
 
 ## Choose an account and date range
 
@@ -32,9 +32,9 @@ The footer displays the opening and ending balances reported for the register re
 
 Select a deposit row to open its deposit details. Select a row with the type **Check**, **Payment**, or **Payments** to open its check details. Other transaction types do not open a detail window from the register. The grid itself does not allow editing.
 
-![](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Check.png)
+![Check details opened from a Check, Payment, or Payments row in the Account Register](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Check.png)
 
-![](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Deposit.png)
+![Deposit details opened from a deposit row in the Account Register](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Deposit.png)
 
 ## Add a check or deposit
 
@@ -55,7 +55,7 @@ The transfer is recorded as a balanced journal entry: the destination cash accou
 
 This records the transfer in the accounting ledger. It does **not** initiate a money movement through a bank or Plaid. To review synced bank transactions, see [Banking](17-banking.md).
 
-![](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Transfer.png)
+![Transfer form for recording a ledger transfer between two cash accounts](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Register_Transfer.png)
 
 ## Load older activity
 
