@@ -2,7 +2,7 @@
 
 The **Ledgers** tab lets you browse the Ledger Accounts tree and review posting activity for an account. Select an account on the left to load its details on the right. The account and posting grids are read-only.
 
-> **Screenshot placeholder — Ledger Accounts:** Place a readable screenshot of the Ledgers tab here. Show the account tree, selected account, and posting details grid. Mask account numbers, names, descriptions, and financial amounts.
+![Ledger Accounts tree beside the selected account's read-only posting activity and balances](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Ledgers.png)
 
 ## Browse ledger accounts
 
@@ -35,6 +35,6 @@ The grid is read-only. The **Date** column supports filtering; other posting col
 
 Users with **Write Accounting** permission can use the **Journal** quick action while on the Ledgers tab to open the journal-entry workflow. Journal entries are created in that separate workflow, not by editing the ledger grids.
 
-> **Screenshot placeholder — Journal action:** Place a screenshot showing the Journal quick action and, if useful, the journal-entry window it opens. Mask account names, descriptions, and financial amounts.
+![Journal entry workflow for recording accounting debits and credits](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Ledger_Entry.png)
 
 If an account or its activity does not appear, wait for loading to finish and select the account again. Contact an accounting administrator if the account or expected postings are still missing.
