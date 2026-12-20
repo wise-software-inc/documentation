@@ -1,54 +1,47 @@
 # Reconcile
 
-The **Reconcile** tab compares postings for an account with a bank statement. Mark the statement transactions, enter the statement balances, and process only when the difference is zero.
+Use the **Reconcile** tab in Payables to reconcile cash-account postings with a bank statement. The tab lists saved reconciliations. Start a new reconciliation or select a saved one from the list to review it.
 
-> **Screenshot placeholder — Statement Reconciliation:** Place a screenshot of the Reconcile tab with an account selected. Show the statement options, posting grid, selected-account totals, Difference, and Export report button. Mask account names and all transaction and financial data.
+![Saved statement reconciliations showing account, statement dates, balances, deposits, and withdrawals.](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_ReconcileList.png)
 
 ## Start a reconciliation
 
-1. Select the **Add** quick action to start a new reconciliation.
-2. Select the **Account** whose statement you are reconciling. The first available account is selected by default.
-3. Set **Beginning** and **Ending** to the statement period, then enter **Balance Start** and **Balance End** from the statement. The dates default to the current calendar month's first and last days; review them before continuing.
+1. Select **Add** in the Payables quick actions. Creating a reconciliation requires **Write Accounting** permission.
+2. The **Statement Reconciliation** window opens. Select the **Account** you are reconciling; the first available account is selected by default.
+3. Enter the statement's **Beginning** and **Ending** dates and **Balance Start** and **Balance End**. The dates default to the first and last day of the current month, and the balances default to zero.
+4. Review the unreconciled postings loaded for that account. Changing the account or **Ending** date reloads the postings.
 
-Changing the account or **Ending** date reloads the available postings. The list includes unreconciled postings dated on or before the ending date; older unreconciled items may appear even if they precede the **Beginning** date. Review each posting's date before marking it.
+The posting list includes unreconciled transactions dated on or before the **Ending** date. It is not limited by the **Beginning** date, so older unreconciled postings can appear. Check each posting's date before marking it.
+
+![Reconciliation entry showing statement details and selected unreconciled postings.](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Reconcile_Selections.png)
 
 ## Match statement transactions
 
-Use the checkbox beside each posting to mark it as reconciled. The grid shows:
+Mark the checkboxes for postings that appear on the statement. The grid shows the posting **Date**, **Reference**, **Bank match** identifier when available, **Deposited** amount, and **Withdrawel** amount (the UI's spelling for withdrawals). The count below the grid shows the number of marked items. The totals panel shows the number and total amount of selected deposits and withdrawals, plus the **Difference**.
 
-| Column | Description |
-| --- | --- |
-| **Date** | Posting date. |
-| **Reference** | Posting reference or description. |
-| **Bank match** | Matching bank-transaction identifier, when available. |
-| **Deposited** | Deposit amount. |
-| **Withdrawel** | Withdrawal amount; the current screen spells the heading this way. |
+If matching transactions were staged from Bank Connections for the same account and statement date range, matching postings are checked automatically and a status message reports the result. Review the selected postings before saving. Bank-match links are saved only when the reconciliation is processed; matches that could not be applied remain staged.
 
-The count beneath the grid shows how many items are marked. The totals panel shows the selected **Deposited** and **Withdrawn** amounts and the **Difference** (labeled **Diffrence** in the current screen).
+![Reconciliation posting options with bank-match information and deposit and withdrawal totals.](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Reconcile_Options.png)
 
-> **Screenshot placeholder — Matched postings:** Show several statement-matched postings checked, the item count, deposit and withdrawal totals, and a zero Difference. Mask dates, references, bank-match identifiers, account details, and amounts.
+## Balance and save
 
-If matches have been staged from Bank Connections, matching postings are selected automatically and a status message reports how many were applied. Review these selections before processing; bank-match links are not saved until the reconciliation is processed. Any matches that could not be applied remain staged for review.
+The Difference is calculated as:
 
-## Balance and process
+`Balance Start + Deposited - Balance End - Withdrawn`
 
-The **Difference** calculation is:
+The current entry window does not provide fields for entering interest income or service charges. For a new reconciliation, those adjustments are zero.
 
-`Balance Start + Deposited + interest income - service charges - Balance End - Withdrawn`
+**Save reconciliation** is enabled when the account and both dates are set, the Difference is zero, at least one positive deposit or withdrawal is selected, and you have **Write Accounting** permission. Review the balances and selected postings, then select **Save reconciliation**. After a successful save, the entry window closes and the saved list refreshes.
 
-The current Reconcile screen does not provide fields for entering interest income or service charges. For a new reconciliation, those adjustments start at zero.
+## Review saved reconciliations
 
-The **Process** action is enabled only when the beginning and ending dates and account are set, the Difference is zero, at least one positive deposit or withdrawal is included, and you have **Write Accounting** permission. Review the checked postings and both statement balances, then select **Process** to save the reconciliation. After a successful save, the form is cleared.
+The saved reconciliation list shows the account, statement start and end dates, beginning and ending balances, deposits, and withdrawals. Select a saved reconciliation to open its details. Saved details are read-only. Users with **Delete Accounting** permission can use **Delete this Reconcile** in the details window; after confirmation, the reconciliation is deleted and its transactions become unreconciled.
 
-## Saved reconciliations and reports
-
-Opening a saved reconciliation displays its statement details and postings read-only. Select **Export report** to save its report as a CSV file. The report includes account and statement details, posting dates and references, deposit and withdrawal amounts, and available bank-match information. An unsaved reconciliation cannot be exported.
-
-> **Screenshot placeholder — Export report:** Show the Export report button and the CSV save dialog for a saved reconciliation. Mask account details and the local file path.
+![Saved reconciliation details with statement information and reconciled postings.](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Reconcile_Saved.png)
 
 ## Troubleshooting
 
-- **No postings appear:** Confirm the account and **Ending** date. The list includes only unreconciled postings up to that date.
-- **Difference is not zero:** Recheck the statement balances and the checked postings. The Difference must be zero before processing.
-- **Process is unavailable:** Confirm you have **Write Accounting** permission, the dates and account are set, and at least one positive deposit or withdrawal is checked.
-- **A staged bank match is missing:** Confirm the mapped account and statement dates. Review the status message; unmatched items remain staged and are not linked until processing succeeds.
+- **No postings appear:** Confirm the selected account and **Ending** date. Only unreconciled postings dated on or before the ending date are listed.
+- **Difference is not zero:** Recheck the statement balances and selected postings. The Difference must be zero before saving.
+- **Save reconciliation is unavailable:** Confirm you have **Write Accounting** permission, the account and both dates are set, the Difference is zero, and at least one positive deposit or withdrawal is selected.
+- **A staged bank match is missing:** Confirm the selected account and statement date range match the staged item. Review the status message; unresolved matches remain staged and are not linked until the reconciliation saves successfully.

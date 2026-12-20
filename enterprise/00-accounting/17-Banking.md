@@ -1,8 +1,19 @@
 # Banking
 
-The **Banking** tab reviews transactions from active bank accounts connected through **Bank Connections**. It displays suggested ledger postings and lets you stage potential matches for statement reconciliation. Staging a match does not save a ledger link; the link is saved only when the reconciliation is processed.
+Use the **Banking** tab to connect and map organization bank accounts, then review their transactions and suggested ledger postings. Transaction matches are staged for statement reconciliation; a staged match is not saved until the reconciliation is processed.
 
-> **Screenshot placeholder — Banking transaction review:** Place a screenshot of the Banking tab showing the mapped bank-account selector, From Date and To Date, transaction grid, and available actions. Mask bank and merchant names, account identifiers, transaction IDs, posting references, and financial amounts.
+## Connect and map bank accounts
+
+1. In **Your Accounts**, select **Connect Bank Account**.
+2. In the secure Plaid window, choose your financial institution, complete its sign-in and authorization steps, then select the bank accounts to connect.
+3. When the connection is saved, the selected accounts appear under **Your Accounts**. If **Retry Saving Connection** appears, select it to finish saving the connection before leaving the screen.
+4. For each connected bank account, choose an active cash ledger account from its dropdown, then select the adjacent save button. Confirm the status changes to **Mapped to** the selected account. Map each bank account separately.
+
+Only active cash ledger accounts are available for mapping. If none are available, the screen displays **No active cash accounts are available to map**; ask an accounting administrator to make an active cash account available. Only connected accounts with a ledger mapping are available for transaction review.
+
+> **Screenshot placeholder — Connect and map bank accounts:** Show **Connect Bank Account**, a connected bank account with its ledger-account dropdown, save button, and mapping status. Mask institution and account names, account identifiers, and balances.
+
+> **Screenshot placeholder — Banking transaction review:** Place a screenshot of the transaction review view showing the mapped bank-account selector, From Date and To Date, transaction grid, and available actions. Mask bank and merchant names, account identifiers, transaction IDs, posting references, and financial amounts.
 
 ## Choose an account and review period
 

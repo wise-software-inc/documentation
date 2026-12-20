@@ -15,7 +15,6 @@ The tabs across the top of the screen open these areas:
 | **Account Register** | Review activity for a cash account. See [Account Register](04-account-register.md). |
 | **Sales Tax** | Open sales tax information. See [Sales Tax](08-sales-tax.md). |
 | **Ledgers** | Open ledger information. See [Ledgers](10-ledgers.md). |
-| **Pay Invoices** | Open the vendor invoice payment workflow. See [Pay Invoices](11-pay-invoices.md). |
 | **Reconcile** | Open account reconciliation. See [Reconcile](16-reconcile.md). |
 | **Banking** | Open banking features. This tab appears only when Banking is enabled for the organization. See [Banking](17-banking.md). |
 
@@ -67,6 +66,5 @@ The dashboard can extend below the visible area. Use the vertical scrollbar to v
 - [Account Register](04-account-register.md)
 - [Sales Tax](08-sales-tax.md)
 - [Ledgers](10-ledgers.md)
-- [Pay Invoices](11-pay-invoices.md)
 - [Reconcile](16-reconcile.md)
 - [Banking](17-banking.md)
