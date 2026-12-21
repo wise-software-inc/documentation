@@ -10,6 +10,11 @@ Use **Catalog Search** to find products in Wise's online catalog, review their d
 4. Press **Enter** or select the search button.
 5. Review the **Online Catalog Items** results. The list shows product, manufacturer part number, manufacturer, status, replacement, and catalog category. Use **Previous** and **Next** to browse result pages.
 
+![Catalog Search manufacturer filter selected to narrow online catalog results](https://wiselibrary.blob.core.windows.net/docs/Windows/Inventory_Catalog_Manufacturer_filter.png)
+
+
+![Catalog Search results showing product search, online catalog items, product status, replacement details, and selection controls](https://wiselibrary.blob.core.windows.net/docs/Windows/Inventory_Catalog_Search.png)
+
 The current screen allows a maximum of 50 selected catalog products at a time. Review the product's status and replacement information before deciding to add or update it. The current visible search form does not provide an exact UPC/GTIN search toggle.
 
 ## Review and process catalog selections
@@ -25,6 +30,10 @@ The current screen allows a maximum of 50 selected catalog products at a time. R
 5. For a new item, review the **New inventory defaults** and select the appropriate inventory type, category, unit type, season, and tax category. These defaults apply to new products in the batch.
 6. For an update, confirm the selected local inventory match. Its **Existing inventory settings** are shown for reference; they are not editable in this review step.
 7. Select **Process**. Review the confirmation counts and confirm only when you are ready to save.
+
+![Review Catalog Selections list showing selected products, match status, suggested action, and processing controls](https://wiselibrary.blob.core.windows.net/docs/Windows/Inventory_Catalog_Review.png)
+
+![Selected catalog product details with manufacturer part number, status, replacement information, and inventory match details](https://wiselibrary.blob.core.windows.net/docs/Windows/Inventory_Catalog_Details.png)
 
 The inventory batch is saved atomically: if the batch is rejected, none of its changes are saved. Products left in **Review** or otherwise not ready are not included as ready creates or updates. Check each result message after processing and resolve rejected items before trying again.
 
