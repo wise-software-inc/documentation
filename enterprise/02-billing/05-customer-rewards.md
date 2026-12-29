@@ -27,7 +27,14 @@ Points are earned when an eligible invoice transitions from an outstanding balan
 
 The award uses the item points per unit, the customer's reward multiplier, and the invoiced quantity. When an invoice uses both points and other tenders, only the portion funded by non-points tenders contributes to earning. A fully points-funded purchase earns no points. The system records reward activity with the settlement; do not calculate or enter a manual balance adjustment to compensate for an expected award.
 
-Returns, voids, and reversals can create corresponding reward ledger activity. They do not rewrite the original history entry. For unusual or legacy transactions, use the customer history and Reward Activity report for review rather than inferring missing activity from invoice dates or descriptions.
+## Returns and reversals
+
+Reward reversals are recorded as new history entries; they do not edit or delete the original earning or redemption. The two main reversal cases are different:
+
+- **Reversing earned points:** If a return reverses items from a reward-earning purchase, the points earned for the returned quantity are reversed. A partial return reverses only the attributable portion, and repeated returns cannot reverse more than the original award. If a payment reversal or void reopens a paid invoice, its outstanding award is reversed once. If that invoice is later fully paid again, the new settlement may earn a new award.
+- **Restoring redeemed points:** If a reward-points payment is voided or reversed through the authorized payment-reversal workflow, restore the points spent in that original payment, using its original conversion—not today's rate. For a mixed-tender refund, the points-funded share is restored as points and the money-funded share returns to its original tender. Restored points are not cash.
+
+A merchandise return reverses points earned on returned items; it does not, by itself, restore points that were separately spent on a reward payment. Legacy awards without reliable invoice-line links are not guessed and may need review. If an authorized reversal removes points that have already been spent, the balance can become negative; further redemption is blocked until the balance is positive. The estimated spendable value changes with the current balance and is calculated using the configured points-to-dollar rate and allowed redemption increment. A negative balance has no spendable value; the estimate is not cash owed or a guaranteed refund, and it may be unavailable when the conversion rate is not configured.
 
 ## Redeem points on an invoice payment
 
@@ -47,7 +54,7 @@ On the customer **Dashboard**, select **History** next to the reward-points bala
 
 Older history may have no trustworthy date. The coverage date indicates the period represented by the detailed history; do not interpret older undated entries as dated transactions or treat partial history as a complete lifetime statement. The current customer history window loads up to its first 100 entries. Use [Reward Activity](../12-reports/01-reward-activity.md) for a date-range report and paging.
 
-> **Screenshot placeholder — Customer reward history:** Show the customer Dashboard balance and history window. Mask customer, invoice, inventory, and store details.
+> **Screenshot placeholder — Customer reward history:** Show the customer Dashboard balance and history window with an earning and a reversal entry. Mask customer, invoice, inventory, and store details.
 
 ## See also
 

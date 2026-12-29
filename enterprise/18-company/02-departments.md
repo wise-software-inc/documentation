@@ -24,4 +24,8 @@ Deactivating a department or changing its store availability affects where it ca
 
 > **Screenshot placeholder — Add/Edit Department:** Show the Add Department or Edit Department form with Code, Name, Active, Available at stores, and Save. Mask department and store names.
 
-For department assignment on invoices and credit memos, see [Invoices](https://docs.wisesoftwareinc.com/enterprise/billing/invoice) and [Credit](https://docs.wisesoftwareinc.com/enterprise/billing/credit). To review department sales, see [Department Sales Summary](https://docs.wisesoftwareinc.com/enterprise/reports#department-sales-summary).
+## Reports
+
+The **Department Sales Summary** report groups invoice and credit memo line activity by department, including **Unassigned** lines. For report setup, filters, results, print/export, and troubleshooting, see the [Department Sales Summary guide](../12-reports/02-department-sales-summary.md).
+
+For department assignment on invoices and credit memos, see [Invoices](https://docs.wisesoftwareinc.com/enterprise/billing/invoice) and [Credit](https://docs.wisesoftwareinc.com/enterprise/billing/credit).
