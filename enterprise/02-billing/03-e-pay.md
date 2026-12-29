@@ -1,10 +1,10 @@
 # E-Pay
 
-Use **E-Pay** (Suggested Payments) in the customer's Billing workspace to review bank-observed Zelle, Venmo, and possible peer-to-peer (P2P) transactions, including unmatched candidates. The E-Pay tab is available when Banking is enabled for the organization; in that case, it appears in place of the Invoices tab.
+Use **E-Pay** (Suggested Payments) in the customer's Billing workspace to review bank-observed Zelle transactions, transactions from **Venmo-Personal accounts**, and other possible peer-to-peer (P2P) activity, including unmatched candidates. The E-Pay tab is available when Banking is enabled for the organization; in that case, it appears in place of the Invoices tab.
 
 E-Pay applies a selected payment in BillingAPI. It does **not** initiate a bank transfer or send money. To connect or map bank accounts, see [Connect and map bank accounts in Banking](../00-accounting/17-banking.md#connect-and-map-bank-accounts).
 
-> **Screenshot placeholder — E-Pay candidate review:** Show the E-Pay tab with the candidate grid, one selected candidate, its application status, and the Apply payment button. Mask customer and counterparty names, account names, transaction IDs, and amounts.
+![E-Pay candidate review showing bank-observed transactions, candidate details, application status, and the Apply payment action](https://wiselibrary.blob.core.windows.net/docs/Windows/Billing_EPay.png)
 
 ## Review payment candidates
 

@@ -1,4 +1,4 @@
-Selecting **Scheduling** from the main menu opens the scheduling area. The **Routes** screen is the default view.
+Selecting **Scheduling** from the main menu opens the scheduling area. The **Routes** screen is the default view. For equipment-service bookings, service offerings, and service history, see the [Equipment Maintenance guide](https://docs.wisesoftwareinc.com/enterprise/scheduling/equipment-maintenance).
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_1.4e77f1bd.png)
 

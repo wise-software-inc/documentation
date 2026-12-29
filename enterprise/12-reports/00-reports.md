@@ -1,4 +1,4 @@
-Selecting Reports from the main menu on the left of the dashboard will take you to the reports area.
+Selecting Reports from the main menu on the left of the dashboard will take you to the reports area. For reward points activity, balances, and inventory earnings, see the [Reward Activity report guide](01-reward-activity.md).
 
 For department configuration, see [Departments](https://docs.wisesoftwareinc.com/enterprise/company/departments). To assign a department to a billing line, see [Invoices](https://docs.wisesoftwareinc.com/enterprise/billing/invoice) or [Credit](https://docs.wisesoftwareinc.com/enterprise/billing/credit).
 
