@@ -2,7 +2,7 @@
 
 > Draft for release verification. Confirm these steps in the deployed desktop app before publication.
 
-Use **Sales Orders** to check an existing order or review one awaiting a back-office decision. You do not need to select a customer first. To approve a customer quote instead, start in [Billing > Estimate](../02-billing/08-estimate.md).
+Use **Sales Orders** to check an existing order or review one awaiting a back-office decision. You do not need to select a customer first. To approve a customer quote instead, start in [Billing > Estimate](../../enterprise/02-billing/08-estimate.md).
 
 ## Open an order
 
@@ -35,4 +35,4 @@ Approval, fulfillment and payment are separate. Use the order's origin to decide
 | Desktop estimate requiring fulfillment | The invoice follows completed fulfillment. Check outstanding line quantities before investigating a missing invoice. |
 | Retail point-of-sale transaction | The sale already has an invoice. The order links that invoice; do not issue another for the same sale. |
 
-For a related work order, check its [tasks and scheduling](../04-customers/20-work-orders.md). A template does not reserve a technician's time. Check the [invoice](../02-billing/02-invoice.md) for payment details. If the expected link is missing after fulfillment, ask Billing to investigate the order UID before creating a manual charge.
+For a related work order, check its [tasks and scheduling](../../enterprise/04-customers/20-work-orders.md). A template does not reserve a technician's time. Check the [invoice](../../enterprise/02-billing/02-invoice.md) for payment details. If the expected link is missing after fulfillment, ask Billing to investigate the order UID before creating a manual charge.

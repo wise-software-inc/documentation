@@ -1,6 +1,14 @@
 # Documentation
 The source for Wise Software's documentation. Only members in the Documentation team may edit. Please request access if you are not in it.
 
+## Help topics
+
+Maintain `help-topics.json` alongside `structure.yml`. Keep each dotted ID stable. Use the exact Git spelling for `source`, the lowercase public path for `route`, and an optional rendered heading ID without `#` for `anchor`. Multiple topics can share one page. Choose the product name from `structure.yml`.
+
+Use `draft` or `under-review` until the module verifies the workflow and the Documentation team approves the article. Only `published` topics enter the public JSON; `includeInLlms` separately opts them into discovery. Keep old IDs as `deprecated` or `retired`, never reassign them. Preserve redirects for old clients separately. Catalog status does not hide pages from ordinary browsing.
+
+From the documentation-site checkout run `node scripts/check-catalog.mjs ../Documentation` before publishing. Release the catalog and its reviewed articles together before deploying the generated endpoints.
+
 ## `structure.yml`
 This file contains the metadata for all environments (in a sense, a collection of categories and pages for a specific product). A typical environment will look like this:
 

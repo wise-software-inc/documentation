@@ -51,7 +51,7 @@
     },
     {
       "id": "Accounting.Banking", "product": "Enterprise", "title": "Banking",
-      "source": "enterprise/00-accounting/17-banking.md", "route": "/enterprise/accounting/banking",
+      "source": "enterprise/00-accounting/17-Banking.md", "route": "/enterprise/accounting/banking",
       "description": "Connect and map bank accounts, review bank transactions, and match them to ledger postings. Available when Banking is enabled.",
       "status": "published", "includeInLlms": true
     },
@@ -107,7 +107,7 @@
       "id": "Billing.Estimate", "product": "Enterprise", "title": "Estimates",
       "source": "enterprise/02-billing/08-estimate.md", "route": "/enterprise/billing/estimate",
       "description": "Create and manage estimates and continue through the approval workflow.",
-      "status": "published", "includeInLlms": true
+      "status": "under-review", "includeInLlms": false
     },
     {
       "id": "Billing.Statement", "product": "Enterprise", "title": "Statements",
@@ -129,7 +129,7 @@
     },
     {
       "id": "SalesOrders.Lookup", "product": "Enterprise", "title": "Sales Orders",
-      "source": "enterprise/20-sales-orders/00-review.md", "route": "/enterprise/sales-orders/review",
+      "source": "drafts/20-sales-orders/00-review.md", "route": "/enterprise/sales-orders/review",
       "description": "Review an existing order by UID.",
       "status": "draft", "includeInLlms": false
     }

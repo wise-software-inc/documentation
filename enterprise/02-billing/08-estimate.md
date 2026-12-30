@@ -1,6 +1,6 @@
 # Estimate
 
-Use **Billing > Estimate** to quote products or services. Confirm the customer, line descriptions, quantities, prices and taxes before saving. Saving a draft does not create a sales order.
+Use **Billing > Estimate** to quote products or services. Confirm the customer, line descriptions, quantities, prices and taxes before saving.
 
 ![Estimate editor](https://wiselibrary.blob.core.windows.net/docs/Windows/Estimate.png)
 
@@ -11,7 +11,7 @@ Use **Email** to send the quote. Check email history for the delivery record and
 
 
 # Convert
-These steps apply when the desktop conversion action opens **Approve Estimate**. Conversion approves the estimate and creates a sales order. It is not a shortcut for making a second invoice.
+These steps apply when the desktop conversion action opens **Approve Estimate**. Check for an existing invoice before approving a quote.
 
 1. Open the accepted estimate, review the final amount and save your changes. Choose the approval quick action.
 2. If no fulfillment is needed, leave **Fulfillment is required** clear. If work must be completed first, select it and choose the appropriate **Work-order template**. If the template is missing, select **Cancel** and check with Scheduling.
@@ -25,7 +25,7 @@ These steps apply when the desktop conversion action opens **Approve Estimate**.
 Choose a billing note to include with the estimate. Manage the available notes in [Billing Settings](https://docs.wisesoftwareinc.com/enterprise/billing/settings/billing-notes).
 
 # Work Order
-Selecting a template is not the same as scheduling an appointment. Review the resulting [work order tasks](../04-customers/20-work-orders.md) for assignments and dates. If you have the sales order UID, use [Sales Orders](../20-sales-orders/00-review.md) to check fulfilled quantities and linked invoices.
+Selecting a template is not the same as scheduling an appointment. Review the resulting [work order tasks](../04-customers/20-work-orders.md) for assignments and dates.
 
 # Online
 When emailing out estimates you can include a link to give the customer the ability to approve the estimate online. Note that your email template may not have that link by default, if that is the case then please reach out to us to help getting that setup.
