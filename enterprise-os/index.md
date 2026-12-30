@@ -1,16 +1,16 @@
-# Wise Software - Enterprise tutorial. In this section, we will cover navigating and using the dashboard.
+# Enterprise OS
 
-Navigation and Search
+Use Enterprise OS on iOS and Android. For Windows desktop instructions, see [Enterprise](https://docs.wisesoftwareinc.com/enterprise).
+
+For field work, start with [My Tasks](02-service/00-tasks.md) or [Work Orders](02-service/01-work-orders.md).
 
 # Dashboard
 
-– When first logging in the you will be greeted with the Dashboard
-
-This dashboard gives quick access to how many Service Stops, Work Orders, Reminders and Tasks are completed and need to be completed. It will also show the next 3 upcoming activities in chronological order.
+Open **Dashboard** to review the day's work. Check **Next Activity** for upcoming stops, work order tasks and assigned equipment services. For a different day, open **Activities > Jobs** and check the date.
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Mobile/dashboard.png)  ![](https://wiselibrary.blob.core.windows.net/docs/Mobile/dashboard2.png)
 
-# Upcoming Activites
+# Upcoming Activities
 
 Swiping right on any activity will reveal 2 options route & notify.
 
@@ -27,12 +27,22 @@ Clicking on notify will send an SMS message to the customer letting them know th
 
 # Navigation Bar
 
-If running on a tablet the nvigation bar will already be displayed, if on a smaller device it may accessed by clicking the top left icon (Hambuger Button) or by swiping right from the top portion of the app.
+On a tablet the navigation bar may already be visible. On a smaller device, tap the menu at the top left to open it.
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Mobile/dashboard-menu.png)
 
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Mobile/Menu.png)
+
+## Retail register
+
+If you use the register, open a till session before starting a transaction. If prompted, go to **Tills** and open the correct session before returning to the register.
+
+1. Use customer search if the sale belongs to an account. Confirm the customer before adding products.
+2. Search for or scan the product. Review each item, the quantities, discounts and **Total**.
+3. Choose **Payment** to continue to payment. Opening this screen does not confirm that payment succeeded. Check the transaction result before attempting to collect again.
+
+[SCREENSHOT NEEDED: Enterprise OS register with sample items, discounts, total and Payment. Exclude customer and payment information.]
 
 
 

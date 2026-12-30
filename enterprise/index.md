@@ -5,12 +5,18 @@ Here is a quick start to getting to the most common tasks.
 @workflow[/enterprise/billing/invoice#add]{Create an invoice}
 @workflow[/enterprise/billing/payment]{Create a payment}
 @workflow[/enterprise/billing/dashboard#bulk-billing]{Print or send billing}
+@workflow[/enterprise/customers/work-orders]{Review a customer work order}
+@workflow[/enterprise/scheduling/dispatch]{Assign a work order task}
+@workflow[/enterprise/scheduling/equipment-maintenance]{Book equipment maintenance}
+@workflow[/enterprise/accounting/invoices]{Review or pay vendor invoices}
+@workflow[/enterprise/inventory/dashboard]{Find an inventory item}
+@workflow[/enterprise/payroll/payroll]{Prepare a paycheck}
 
 # Basics
 
 When first logging in you will be greeted with the Activities Dashboard.
 
-This dashboard gives you quick access to your specific jobs for the day including Service Stop, Work Orders, Reminders and Tasks.
+Use the Activities Dashboard to find your assigned work, including service stops, work order tasks and equipment services. For iOS and Android instructions, see [Enterprise OS](https://docs.wisesoftwareinc.com/enterprise-os).
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_1.f5f50bdf.png)
 

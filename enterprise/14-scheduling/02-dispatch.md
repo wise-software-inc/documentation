@@ -1,5 +1,7 @@
 # DISPATCH
 
+The drag-and-drop instructions below apply to Work Order tasks. For a service booked against customer equipment, see [Equipment Maintenance](https://docs.wisesoftwareinc.com/enterprise/scheduling/equipment-maintenance). The Maintenance history is read-only.
+
 Here is where you can see what day and time a technician is scheduled for. These can be sorted by the Day, Week, Month, and Timeline tabs above the technician photos. The dispatch view has 3 main sections the main dispatch board, the unscheduled tasks view and the employee calendars. Work order tasks can be dragged between each of these and between differant techs on the dispatch board.
 
 

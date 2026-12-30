@@ -1,6 +1,8 @@
 # Details
 
-The details view is where you define the the overall details of the work order. Subject should be a summary of the job, while description will have more in depth detail. Note that what is in the subject will be displayed in lists and dashboards depending on view and device.
+1. Open the work order and check the customer and location before editing **Detail**.
+2. Write a short **Subject** that a dispatcher can recognize in a list, such as "Replace leaking pump seal". Use **Description** for symptoms, access instructions and the work requested.
+3. Check the category, priority and person reporting the issue. Open **Tasks** to confirm who will do the work and when.
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Windows/WorkOrder.png)
 
@@ -14,7 +16,7 @@ The overview section will be displayed on each of the work order tabs. It will d
 
 
 # Statuses
-There are 6 differant statuses:
+Check the current status before dispatching more work. Statuses include:
 
  - Canceled
 
@@ -31,11 +33,11 @@ There are 6 differant statuses:
  - To Do
 
 # Deleting Work Order
-Clicking on the delete icon will delete the work order. Keep in mind that if there are invoices, the work order cannot be deleted until they are removed. 
+If linked invoices prevent deletion, ask Billing to review the records. Do not delete an invoice just to remove a work order.
 
 
 # Output
-Output will allow selecting which tasks nthat eed to printed.
+Choose **Output** and select the tasks to print.
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Windows/WorkOrderOutputOptions.png)
 

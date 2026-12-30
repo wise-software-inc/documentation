@@ -1,6 +1,6 @@
 # Work Orders
 
-Work orders unlike service stops are not set to be recurring and will need to be regulary scheduled. Here you can edit work orders that can be assigned by calendar to your different employees. A work order can be assigned to multiple people under the Tasks tab. Pictures, invoices, billables & notes, can all be added to the work order. The work order will also show you the equipment at the location.
+Open **Customers > Work Orders** for the customer and select the job. Use **Detail** for the request, **Tasks** for assignments, **Equipment** for items at the location and **Notes** for updates. Check **Billable** and **Invoices** before charging the customer.
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_45.86a24ed1.png)
 
@@ -8,17 +8,23 @@ The work orders view will also quickly show which have been invoiced and which h
 
 # Scheduling
 
-Work order can be scheduled in a few ways. Either on the work order task itself,[dispatch](https://docs.wisesoftwareinc.com/enterprise/scheduling/dispatch) or when adding a new one.
+Assign each task and set its scheduled time on the task or in [Dispatch](https://docs.wisesoftwareinc.com/enterprise/scheduling/dispatch). Different tasks can have different technicians and start times.
 
 
 
 # Add
 
-When creating a new work order the screen will be divided into two sections (if the Wise Software GPS services are enabled) ortherwise only the left hand will be displayed.
+Choose a blank work order or an available template. Review template tasks, planned durations and materials before selecting **Create Work Order**. Dates on the planning timeline are not booked appointments. Check for unassigned tasks and schedule them separately.
 
 ![](https://wiselibrary.blob.core.windows.net/docs/Windows/WorkOrderGps.png)
 
-Subject is the only required field needed to create a work order. By default the date will be set to todays date, but may be changed to a later date depending on needs.
+Enter a **Subject** and check the location and date. If GPS is enabled, use the map to review nearby activities.
+
+## Record material usage
+
+1. In the work order editor, open **Usage** and select the task that used the material.
+2. Search by name, SKU or part number. Select the product, enter the actual quantity and choose **Record**.
+3. Check **Usage History** before recording another entry. Review **Billable** separately. A part used under warranty, for example, may not be a customer charge.
 
 # Categories
 

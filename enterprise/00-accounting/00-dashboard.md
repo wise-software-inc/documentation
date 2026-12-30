@@ -30,7 +30,9 @@ The cards summarize the vendor invoices and account balances loaded for the dash
 
 ![Accounting Dashboard summary cards for payables, overdue invoices, DPO, current ratio, and cash coverage](https://wiselibrary.blob.core.windows.net/docs/Windows/Accounting_Dashboard_KPI.png)
 
-**Cash Coverage note:** The dashboard calculation compares cash with payables, but the card's tooltip describes coverage of interest payments. Until those are reconciled, interpret the card according to the calculation described above.
+**Before using these indicators:** The colors and thresholds describe the current display, not an approved payment policy. DPO displays zero when expense debits are zero or negative. Cash Coverage displays zero when total payables are zero or negative. In those cases, check the underlying balances rather than interpreting zero as a payment interval or cash shortage.
+
+**Cash Coverage tooltip:** The tooltip mentions interest payments, but the calculation uses total payables. Do not use this card to measure interest coverage. Confirm the figures with Accounting before making payment decisions.
 
 ## Dashboard panels
 

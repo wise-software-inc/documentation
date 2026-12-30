@@ -1,0 +1,137 @@
+{
+  "schemaVersion": 1,
+  "topics": [
+    {
+      "id": "Shell.Home", "product": "Enterprise", "title": "Enterprise help index",
+      "source": "enterprise/index.md", "route": "/enterprise",
+      "description": "Browse help by product area.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.Dashboard", "product": "Enterprise", "title": "Accounting Dashboard",
+      "source": "enterprise/00-accounting/00-dashboard.md", "route": "/enterprise/accounting/dashboard",
+      "description": "View the accounting overview and navigate to invoices, account registers, sales tax, ledgers, reconciliation, and banking.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.Invoices", "product": "Enterprise", "title": "Vendor Invoices",
+      "source": "enterprise/00-accounting/02-invoices.md", "route": "/enterprise/accounting/invoices",
+      "description": "Review, add, and edit vendor invoices, and pay selected invoices.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.PayInvoices", "product": "Enterprise", "title": "Pay vendor invoices",
+      "source": "enterprise/00-accounting/02-invoices.md", "route": "/enterprise/accounting/invoices", "anchor": "pay-vendor-invoices",
+      "description": "Pay selected vendor invoices.",
+      "status": "published", "includeInLlms": false
+    },
+    {
+      "id": "Accounting.Register", "product": "Enterprise", "title": "Account Register",
+      "source": "enterprise/00-accounting/04-account-register.md", "route": "/enterprise/accounting/account-register",
+      "description": "Review cash-account activity, including checks, deposits, and transfers.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.SalesTax", "product": "Enterprise", "title": "Sales Tax",
+      "source": "enterprise/00-accounting/08-sales-tax.md", "route": "/enterprise/accounting/sales-tax",
+      "description": "Review sales-tax activity and record payments to tax authorities.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.Ledgers", "product": "Enterprise", "title": "Ledgers",
+      "source": "enterprise/00-accounting/10-ledgers.md", "route": "/enterprise/accounting/ledgers",
+      "description": "Review ledger accounts and record journal entries.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.Reconcile", "product": "Enterprise", "title": "Reconcile",
+      "source": "enterprise/00-accounting/16-reconcile.md", "route": "/enterprise/accounting/reconcile",
+      "description": "Reconcile cash-account postings against a bank statement and review saved reconciliations.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Accounting.Banking", "product": "Enterprise", "title": "Banking",
+      "source": "enterprise/00-accounting/17-banking.md", "route": "/enterprise/accounting/banking",
+      "description": "Connect and map bank accounts, review bank transactions, and match them to ledger postings. Available when Banking is enabled.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Customers.WorkOrders", "product": "Enterprise", "title": "Work Orders",
+      "source": "enterprise/04-customers/20-work-orders.md", "route": "/enterprise/customers/work-orders",
+      "description": "Create and edit customer work orders, including their tasks and related details.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Scheduling.WorkOrders", "product": "Enterprise", "title": "Scheduling work orders",
+      "source": "enterprise/14-scheduling/06-workorders.md", "route": "/enterprise/scheduling/workorders",
+      "description": "Review work-order task history, assignments, statuses, and payment actions.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Scheduling.Dispatch", "product": "Enterprise", "title": "Scheduling Dispatch",
+      "source": "enterprise/14-scheduling/02-dispatch.md", "route": "/enterprise/scheduling/dispatch",
+      "description": "Dispatch service technicians.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Dashboard", "product": "Enterprise", "title": "Billing Dashboard",
+      "source": "enterprise/02-billing/00-dashboard.md", "route": "/enterprise/billing/dashboard",
+      "description": "Review a customer's billing status, balance, history, and related activity.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Invoice", "product": "Enterprise", "title": "Invoices",
+      "source": "enterprise/02-billing/02-invoice.md", "route": "/enterprise/billing/invoice",
+      "description": "Create and manage customer invoices, and review invoice actions.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Payment", "product": "Enterprise", "title": "Payments",
+      "source": "enterprise/02-billing/04-payment.md", "route": "/enterprise/billing/payment",
+      "description": "Record customer payments and apply amounts to open invoices.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.EPay", "product": "Enterprise", "title": "E-Pay",
+      "source": "enterprise/02-billing/03-e-pay.md", "route": "/enterprise/billing/e-pay",
+      "description": "Review bank-observed payment candidates for a customer and apply eligible payments in Billing; this does not initiate a transfer.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Credit", "product": "Enterprise", "title": "Credits",
+      "source": "enterprise/02-billing/06-credit.md", "route": "/enterprise/billing/credit",
+      "description": "Create customer credits and apply available credit to invoices.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Estimate", "product": "Enterprise", "title": "Estimates",
+      "source": "enterprise/02-billing/08-estimate.md", "route": "/enterprise/billing/estimate",
+      "description": "Create and manage estimates and continue through the approval workflow.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Statement", "product": "Enterprise", "title": "Statements",
+      "source": "enterprise/02-billing/10-statement.md", "route": "/enterprise/billing/statement",
+      "description": "Generate and review customer billing statements.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Billing.Recurring", "product": "Enterprise", "title": "Recurring Billing",
+      "source": "enterprise/02-billing/12-recurring.md", "route": "/enterprise/billing/recurring",
+      "description": "Set up and manage recurring customer charges.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "Inventory.Dashboard", "product": "Enterprise", "title": "Manage Inventory",
+      "source": "enterprise/08-inventory/00-dashboard.md", "route": "/enterprise/inventory/dashboard",
+      "description": "Manage products and services.",
+      "status": "published", "includeInLlms": true
+    },
+    {
+      "id": "SalesOrders.Lookup", "product": "Enterprise", "title": "Sales Orders",
+      "source": "enterprise/20-sales-orders/00-review.md", "route": "/enterprise/sales-orders/review",
+      "description": "Review an existing order by UID.",
+      "status": "draft", "includeInLlms": false
+    }
+  ]
+}

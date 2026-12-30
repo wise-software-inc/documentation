@@ -157,7 +157,7 @@ If necessary, use the Address pull down to change the address this payment will 
 
 Reference information can be placed in the Reference # field. Note that this field is not required.
 
-Use the Payment Type pull down to select the payment method. You may select Cash, Check, Credit, Debit Card, Electronic Check, Gift Card, PayNow, Reward Points, Processor, and Vault. For the reward-points balance, allowed increments, and invoice allocation workflow, see [Customer Rewards](05-customer-rewards.md).
+Use the Payment Type pull down to select the payment method. You may select Cash, Check, Credit, Debit Card, Electronic Check, Gift Card, PayNow, Reward Points, Processor, and Vault. For the reward-points balance, allowed increments, and invoice allocation workflow, see [Customer Rewards](05-rewards.md).
 
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_4.b9043b81.png)

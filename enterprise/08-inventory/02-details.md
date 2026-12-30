@@ -1,6 +1,14 @@
 # Details
 
-The details tab is where we can edit the main details of the items.
+Use **Details** to identify the current item. To investigate stock changes, open [History](16-history.md).
+
+## Kit and Assembly contents
+
+1. Confirm the parent item's name and SKU. Open **Kit** or **Assembly** when the corresponding tab is available for the item.
+2. Use **Search Inventory** to find a component. Compare the results with the existing contents to avoid adding a duplicate.
+3. Drag the intended product into **Kit Contents** or **Assembly Contents**. Check the component list before leaving the item. Adding a component defines a relationship; use History to check actual stock movements.
+
+## Item identification
 
 ![](https://cdn.realsgii2.dev/wise-software-docs/image_10.734e5aec.png)
 

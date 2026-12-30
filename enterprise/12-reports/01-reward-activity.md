@@ -1,6 +1,6 @@
 # Reward Activity
 , reverals
-Use **Reward Activity** to review customer rewards activity over a selected date range. The report shows a transaction-level activity grid, inventory earning detail, and summary figures for earning, redemption, and balances. For reward setup and payment workflows, see [Customer Rewards](../02-billing/05-customer-rewards.md).
+Use **Reward Activity** to review customer rewards activity over a selected date range. The report shows a transaction-level activity grid, inventory earning detail, and summary figures for earning, redemption, and balances. For reward setup and payment workflows, see [Customer Rewards](../02-billing/05-rewards.md).
 
 > **Screenshot placeholder — Reward Activity report:** Show the date controls, activity grid, inventory earnings, and earning/redemption summary panels. Mask customer names, invoice numbers, inventory names, store names, and point totals.
 
